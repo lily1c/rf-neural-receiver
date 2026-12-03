@@ -1,0 +1,6 @@
+-r requirements-core.txt
+torch>=2.2
+onnx>=1.15
+sionna>=0.19; python_version >= "3.10"
+faster-whisper>=1.1
+jiwer>=3.0

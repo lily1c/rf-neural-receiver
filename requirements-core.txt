@@ -1,0 +1,10 @@
+numpy>=1.26
+scipy>=1.11
+soundfile>=0.12
+pystoi>=0.4
+scikit-learn>=1.4
+onnxruntime>=1.17
+matplotlib>=3.8
+librosa>=0.10
+pandas>=2.1
+PyYAML>=6.0

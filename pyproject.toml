@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=58.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rf-neural-receiver"
+version = "0.1.0"
+description = "Physics-informed 6-link RF I/Q neural receiver training and benchmark suite for speech recovery"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "soundfile>=0.12",
+  "pystoi>=0.4",
+  "scikit-learn>=1.4",
+  "onnxruntime>=1.17",
+  "matplotlib>=3.8",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

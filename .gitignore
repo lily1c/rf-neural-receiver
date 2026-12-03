@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+outputs/
+data/rf_dataset/train/
+data/rf_dataset/val/
+data/rf_dataset/test/
+*.pt
+*.onnx
+.DS_Store

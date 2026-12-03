@@ -1,0 +1,19 @@
+corpus_manifest: /Users/assabasova/speech-modulation-asr/data/master/master_manifest.json
+corpus_root: /Users/assabasova/speech-modulation-asr
+audio_sr: 24000
+osr: 4
+rf_sr: 96000
+links:
+  - am_normal
+  - am_overmod
+  - dsbsc_phase
+  - fm_nbfm
+  - fsk_bfsk
+  - psk_bpsk
+training:
+  epochs: 20
+  batch_size: 8
+  window_sec: 1.0
+  channels: 48
+  lr: 0.002
+  seed: 42

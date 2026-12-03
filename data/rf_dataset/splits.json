@@ -1,0 +1,463 @@
+{
+  "train": [
+    {
+      "id": "libri_89c6d81d254822430c7c",
+      "speaker_id": "6930",
+      "source": "librispeech-test-clean",
+      "text": "CONCORD RETURNED TO ITS PLACE AMIDST THE TENTS",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_89c6d81d254822430c7c.wav"
+    },
+    {
+      "id": "libri_6d4b13dd430bddaf9c6e",
+      "speaker_id": "6930",
+      "source": "librispeech-test-clean",
+      "text": "CONGRATULATIONS WERE POURED IN UPON THE PRINCESS EVERYWHERE DURING HER JOURNEY",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_6d4b13dd430bddaf9c6e.wav"
+    },
+    {
+      "id": "libri_177dc95742458268b0ad",
+      "speaker_id": "6930",
+      "source": "librispeech-test-clean",
+      "text": "THIS HAS INDEED BEEN A HARASSING DAY CONTINUED THE YOUNG MAN HIS EYES FIXED UPON HIS FRIEND",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_177dc95742458268b0ad.wav"
+    },
+    {
+      "id": "libri_d9dd9aae62052a8b3a13",
+      "speaker_id": "6930",
+      "source": "librispeech-test-clean",
+      "text": "YOU WILL BE FRANK WITH ME I ALWAYS AM",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_d9dd9aae62052a8b3a13.wav"
+    },
+    {
+      "id": "libri_300db57e56412dc7f3ce",
+      "speaker_id": "6930",
+      "source": "librispeech-test-clean",
+      "text": "CAN YOU IMAGINE WHY BUCKINGHAM HAS BEEN SO VIOLENT I SUSPECT",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_300db57e56412dc7f3ce.wav"
+    },
+    {
+      "id": "libri_d1365c597c6a0fe392c5",
+      "speaker_id": "1320",
+      "source": "librispeech-test-clean",
+      "text": "THERE WAS SOMETHING IN HIS AIR AND MANNER THAT BETRAYED TO THE SCOUT THE UTTER CONFUSION OF THE STATE OF HIS MIND",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_d1365c597c6a0fe392c5.wav"
+    },
+    {
+      "id": "libri_fb444dad916634c34f17",
+      "speaker_id": "1320",
+      "source": "librispeech-test-clean",
+      "text": "THE BEAR SHOOK HIS SHAGGY SIDES AND THEN A WELL KNOWN VOICE REPLIED",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_fb444dad916634c34f17.wav"
+    },
+    {
+      "id": "libri_2bf8b586e8971837f9df",
+      "speaker_id": "1320",
+      "source": "librispeech-test-clean",
+      "text": "CAN THESE THINGS BE RETURNED DAVID BREATHING MORE FREELY AS THE TRUTH BEGAN TO DAWN UPON HIM",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_2bf8b586e8971837f9df.wav"
+    },
+    {
+      "id": "libri_1ed198950b96a32e540b",
+      "speaker_id": "1320",
+      "source": "librispeech-test-clean",
+      "text": "THE YOUNG MAN IS IN BONDAGE AND MUCH I FEAR HIS DEATH IS DECREED",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_1ed198950b96a32e540b.wav"
+    },
+    {
+      "id": "libri_8019acc81009788e789d",
+      "speaker_id": "1320",
+      "source": "librispeech-test-clean",
+      "text": "THEY DREW BACK A LITTLE FROM THE ENTRANCE AND MOTIONED TO THE SUPPOSED CONJURER TO ENTER",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_8019acc81009788e789d.wav"
+    },
+    {
+      "id": "libri_7c2b632490188d0d101b",
+      "speaker_id": "5639",
+      "source": "librispeech-test-clean",
+      "text": "FINALLY THE ONE PARTY WENT OFF EXULTING AND THE OTHER WAS LEFT IN DESOLATION AND WOE",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_7c2b632490188d0d101b.wav"
+    },
+    {
+      "id": "libri_fb7be17e606e51916009",
+      "speaker_id": "5639",
+      "source": "librispeech-test-clean",
+      "text": "MEANWHILE RODOLFO HAD LEOCADIA SAFE IN HIS CUSTODY AND IN HIS OWN APARTMENT",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_fb7be17e606e51916009.wav"
+    },
+    {
+      "id": "libri_3e4c418e1133478ea9df",
+      "speaker_id": "5639",
+      "source": "librispeech-test-clean",
+      "text": "IT IS THE ONLY AMENDS I ASK OF YOU FOR THE WRONG YOU HAVE DONE ME",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_3e4c418e1133478ea9df.wav"
+    },
+    {
+      "id": "libri_56cdac5496a784141ab4",
+      "speaker_id": "5639",
+      "source": "librispeech-test-clean",
+      "text": "SHE SAW THAT THE BED WAS GILDED AND SO RICH THAT IT SEEMED THAT OF A PRINCE RATHER THAN OF A PRIVATE GENTLEMAN",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_56cdac5496a784141ab4.wav"
+    },
+    {
+      "id": "libri_b16e7683a6d20e57a166",
+      "speaker_id": "5639",
+      "source": "librispeech-test-clean",
+      "text": "CHOKING WITH EMOTION LEOCADI MADE A SIGN TO HER PARENTS THAT SHE WISHED TO BE ALONE WITH THEM",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_b16e7683a6d20e57a166.wav"
+    },
+    {
+      "id": "libri_33f0ac89fb458c4a3c28",
+      "speaker_id": "260",
+      "source": "librispeech-test-clean",
+      "text": "OH WON'T SHE BE SAVAGE IF I'VE KEPT HER WAITING",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_33f0ac89fb458c4a3c28.wav"
+    },
+    {
+      "id": "libri_a4bfd79a906b53a8f4e0",
+      "speaker_id": "260",
+      "source": "librispeech-test-clean",
+      "text": "AND YESTERDAY THINGS WENT ON JUST AS USUAL",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_a4bfd79a906b53a8f4e0.wav"
+    },
+    {
+      "id": "libri_815d7bd518404ec4579f",
+      "speaker_id": "260",
+      "source": "librispeech-test-clean",
+      "text": "I ALMOST THINK I CAN REMEMBER FEELING A LITTLE DIFFERENT",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_815d7bd518404ec4579f.wav"
+    },
+    {
+      "id": "libri_c55677c72bd59d25f562",
+      "speaker_id": "260",
+      "source": "librispeech-test-clean",
+      "text": "I'LL TRY IF I KNOW ALL THE THINGS I USED TO KNOW",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_c55677c72bd59d25f562.wav"
+    },
+    {
+      "id": "libri_8915ee2cd73416bd0d43",
+      "speaker_id": "260",
+      "source": "librispeech-test-clean",
+      "text": "I SHALL NEVER GET TO TWENTY AT THAT RATE",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_8915ee2cd73416bd0d43.wav"
+    },
+    {
+      "id": "libri_c448ca996f278f8195c7",
+      "speaker_id": "2094",
+      "source": "librispeech-test-clean",
+      "text": "WHO TAUGHT YOU TO SCRUB A FLOOR I SHOULD LIKE TO KNOW",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_c448ca996f278f8195c7.wav"
+    },
+    {
+      "id": "libri_13a3d9da0ec66cf20a62",
+      "speaker_id": "2094",
+      "source": "librispeech-test-clean",
+      "text": "THAT'S THE WAY WITH YOU THAT'S THE ROAD YOU'D ALL LIKE TO GO HEADLONGS TO RUIN",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_13a3d9da0ec66cf20a62.wav"
+    },
+    {
+      "id": "libri_9a6631df2dc756a00519",
+      "speaker_id": "2094",
+      "source": "librispeech-test-clean",
+      "text": "YOU'RE A RARE UN FOR SITTING DOWN TO YOUR WORK A LITTLE WHILE AFTER IT'S TIME TO PUT BY",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_9a6631df2dc756a00519.wav"
+    },
+    {
+      "id": "libri_8552a3b66cfe53fc43b7",
+      "speaker_id": "2094",
+      "source": "librispeech-test-clean",
+      "text": "MUNNY MY IRON'S TWITE TOLD PEASE PUT IT DOWN TO WARM",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_8552a3b66cfe53fc43b7.wav"
+    },
+    {
+      "id": "libri_ea9e2d006688d66724ec",
+      "speaker_id": "2094",
+      "source": "librispeech-test-clean",
+      "text": "MUNNY I TOULD IKE TO DO INTO DE BARN TO TOMMY TO SEE DE WHITTAWD",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_ea9e2d006688d66724ec.wav"
+    },
+    {
+      "id": "libri_984d9f8e57e15e9e948d",
+      "speaker_id": "3575",
+      "source": "librispeech-test-clean",
+      "text": "WE USED TO DISPUTE ABOUT POLITICS AND RELIGION",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_984d9f8e57e15e9e948d.wav"
+    },
+    {
+      "id": "libri_3eaa5697af7e01891b42",
+      "speaker_id": "3575",
+      "source": "librispeech-test-clean",
+      "text": "SHE A TORY AND CLERGYMAN'S DAUGHTER WAS ALWAYS IN A MINORITY OF ONE IN OUR HOUSE OF VIOLENT DISSENT AND RADICALISM",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_3eaa5697af7e01891b42.wav"
+    },
+    {
+      "id": "libri_4eb464b382811c19d8f0",
+      "speaker_id": "3575",
+      "source": "librispeech-test-clean",
+      "text": "JANUARY AND FEBRUARY OF EIGHTEEN THIRTY SEVEN HAD PASSED AWAY AND STILL THERE WAS NO REPLY FROM SOUTHEY",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_4eb464b382811c19d8f0.wav"
+    },
+    {
+      "id": "libri_38c5635cd71102536f88",
+      "speaker_id": "3575",
+      "source": "librispeech-test-clean",
+      "text": "I AM NOT DEPRECIATING IT WHEN I SAY THAT IN THESE TIMES IT IS NOT RARE",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_38c5635cd71102536f88.wav"
+    },
+    {
+      "id": "libri_58e3df190096209ee21f",
+      "speaker_id": "3575",
+      "source": "librispeech-test-clean",
+      "text": "BUT IT IS NOT WITH A VIEW TO DISTINCTION THAT YOU SHOULD CULTIVATE THIS TALENT IF YOU CONSULT YOUR OWN HAPPINESS",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_58e3df190096209ee21f.wav"
+    },
+    {
+      "id": "libri_a9e9f9848d02cc809b5c",
+      "speaker_id": "2961",
+      "source": "librispeech-test-clean",
+      "text": "MANY IF NOT ALL THE ELEMENTS OF THE PRE SOCRATIC PHILOSOPHY ARE INCLUDED IN THE TIMAEUS",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_a9e9f9848d02cc809b5c.wav"
+    },
+    {
+      "id": "libri_360e2a3f1924296b1070",
+      "speaker_id": "2961",
+      "source": "librispeech-test-clean",
+      "text": "PLATO HAD NOT THE COMMAND OF HIS MATERIALS WHICH WOULD HAVE ENABLED HIM TO PRODUCE A PERFECT WORK OF ART",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_360e2a3f1924296b1070.wav"
+    },
+    {
+      "id": "libri_950b4b8a3086aff5c732",
+      "speaker_id": "2961",
+      "source": "librispeech-test-clean",
+      "text": "SOCRATES BEGINS THE TIMAEUS WITH A SUMMARY OF THE REPUBLIC",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_950b4b8a3086aff5c732.wav"
+    },
+    {
+      "id": "libri_76b2ed153306d96976b5",
+      "speaker_id": "2961",
+      "source": "librispeech-test-clean",
+      "text": "I WILL IF TIMAEUS APPROVES I APPROVE",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_76b2ed153306d96976b5.wav"
+    },
+    {
+      "id": "libri_eeaa0d94f1861122182e",
+      "speaker_id": "2961",
+      "source": "librispeech-test-clean",
+      "text": "SOME POEMS OF SOLON WERE RECITED BY THE BOYS",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_eeaa0d94f1861122182e.wav"
+    },
+    {
+      "id": "fleurs_20b0113f81b5acac88a0",
+      "speaker_id": null,
+      "source": "fleurs-en_us-test",
+      "text": "the cabbage juice changes color depending on how acidic or basic alkaline the chemical is",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/fleurs_20b0113f81b5acac88a0.wav"
+    },
+    {
+      "id": "fleurs_e7c795d52cf2acf7cf0a",
+      "speaker_id": null,
+      "source": "fleurs-en_us-test",
+      "text": "many people don't think about them as dinosaurs because they have feathers and can fly",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/fleurs_e7c795d52cf2acf7cf0a.wav"
+    },
+    {
+      "id": "fleurs_4435758bbbdeab855cdf",
+      "speaker_id": null,
+      "source": "fleurs-en_us-test",
+      "text": "twentieth century research has shown that there are two pools of genetic variation hidden and expressed",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/fleurs_4435758bbbdeab855cdf.wav"
+    },
+    {
+      "id": "fleurs_b55c77f77f4307450d90",
+      "speaker_id": null,
+      "source": "fleurs-en_us-test",
+      "text": "through the night between 150 and 200 copies were made now known as dunlap broadsides",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/fleurs_b55c77f77f4307450d90.wav"
+    },
+    {
+      "id": "fleurs_7c0c546987f591c094a8",
+      "speaker_id": null,
+      "source": "fleurs-en_us-test",
+      "text": "the internet combines elements of both mass and interpersonal communication",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/fleurs_7c0c546987f591c094a8.wav"
+    },
+    {
+      "id": "fleurs_f81e805fba295dd6bfed",
+      "speaker_id": null,
+      "source": "fleurs-en_us-test",
+      "text": "but there are a lot of things about birds that still look like a dinosaur",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/fleurs_f81e805fba295dd6bfed.wav"
+    },
+    {
+      "id": "fleurs_b2b75b11387b95bba6fc",
+      "speaker_id": null,
+      "source": "fleurs-en_us-test",
+      "text": "in some areas boiling water for a minute is enough in others several minutes are needed",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/fleurs_b2b75b11387b95bba6fc.wav"
+    },
+    {
+      "id": "fleurs_e7c53202bc0d5ec89c79",
+      "speaker_id": null,
+      "source": "fleurs-en_us-test",
+      "text": "danielle lantagne a un expert on the disease stated the outbreak was likely caused by the peacekeepers",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/fleurs_e7c53202bc0d5ec89c79.wav"
+    },
+    {
+      "id": "fleurs_75d0642a0b1318e9783d",
+      "speaker_id": null,
+      "source": "fleurs-en_us-test",
+      "text": "virtual teams are held to the same standards of excellence as conventional teams but there are subtle differences",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/fleurs_75d0642a0b1318e9783d.wav"
+    },
+    {
+      "id": "fleurs_f2100a95e4dcad0cdab3",
+      "speaker_id": null,
+      "source": "fleurs-en_us-test",
+      "text": "he was subsequently relocated to addenbrooke's hospital in cambridge",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/fleurs_f2100a95e4dcad0cdab3.wav"
+    },
+    {
+      "id": "fleurs_dbd858d0f159c0f28ca4",
+      "speaker_id": null,
+      "source": "fleurs-en_us-test",
+      "text": "this is an important way to distinguish between some verbs and objects",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/fleurs_dbd858d0f159c0f28ca4.wav"
+    }
+  ],
+  "val": [
+    {
+      "id": "libri_999b681a35dd17349c2c",
+      "speaker_id": "7127",
+      "source": "librispeech-test-clean",
+      "text": "UPON THIS MADAME DEIGNED TO TURN HER EYES LANGUISHINGLY TOWARDS THE COMTE OBSERVING",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_999b681a35dd17349c2c.wav"
+    },
+    {
+      "id": "libri_760f8e16face608ae6ba",
+      "speaker_id": "7127",
+      "source": "librispeech-test-clean",
+      "text": "DO YOU THINK SO SHE REPLIED WITH INDIFFERENCE",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_760f8e16face608ae6ba.wav"
+    },
+    {
+      "id": "libri_d4839cf7d1840e1fad0f",
+      "speaker_id": "7127",
+      "source": "librispeech-test-clean",
+      "text": "YES THE CHARACTER WHICH YOUR ROYAL HIGHNESS ASSUMED IS IN PERFECT HARMONY WITH YOUR OWN",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_d4839cf7d1840e1fad0f.wav"
+    },
+    {
+      "id": "libri_0946a48a3f08315ccc81",
+      "speaker_id": "7127",
+      "source": "librispeech-test-clean",
+      "text": "THE PRINCESS INQUIRED NO",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_0946a48a3f08315ccc81.wav"
+    },
+    {
+      "id": "libri_fe635f66273531043491",
+      "speaker_id": "7127",
+      "source": "librispeech-test-clean",
+      "text": "SHE THEN ROSE HUMMING THE AIR TO WHICH SHE WAS PRESENTLY GOING TO DANCE",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_fe635f66273531043491.wav"
+    },
+    {
+      "id": "fleurs_624d50064f99ad2c051c",
+      "speaker_id": null,
+      "source": "fleurs-en_us-test",
+      "text": "but there are a lot of things about birds that still look like a dinosaur",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/fleurs_624d50064f99ad2c051c.wav"
+    },
+    {
+      "id": "fleurs_d82cfffdd4b04daa3183",
+      "speaker_id": null,
+      "source": "fleurs-en_us-test",
+      "text": "travellers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect any travel plans",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/fleurs_d82cfffdd4b04daa3183.wav"
+    }
+  ],
+  "test": [
+    {
+      "id": "libri_41215ca0a6e0367a31d3",
+      "speaker_id": "7729",
+      "source": "librispeech-test-clean",
+      "text": "THE BOGUS LEGISLATURE NUMBERED THIRTY SIX MEMBERS",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_41215ca0a6e0367a31d3.wav"
+    },
+    {
+      "id": "libri_e8fd04a731d21094413d",
+      "speaker_id": "7729",
+      "source": "librispeech-test-clean",
+      "text": "THIS WAS AT THE MARCH ELECTION EIGHTEEN FIFTY FIVE",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_e8fd04a731d21094413d.wav"
+    },
+    {
+      "id": "libri_24a447913314a35843eb",
+      "speaker_id": "7729",
+      "source": "librispeech-test-clean",
+      "text": "THIS WAS A FORMIDABLE ARRAY OF ADVANTAGES SLAVERY WAS PLAYING WITH LOADED DICE",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_24a447913314a35843eb.wav"
+    },
+    {
+      "id": "libri_83e6da9abc99f02d4e7a",
+      "speaker_id": "7729",
+      "source": "librispeech-test-clean",
+      "text": "SEVERAL HUNDRED FREE STATE MEN PROMPTLY RESPONDED TO THE SUMMONS",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_83e6da9abc99f02d4e7a.wav"
+    },
+    {
+      "id": "libri_e8bc74b6d414f079356c",
+      "speaker_id": "7729",
+      "source": "librispeech-test-clean",
+      "text": "THE LEADERS OF THE CONSPIRACY BECAME DISTRUSTFUL OF THEIR POWER TO CRUSH THE TOWN",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_e8bc74b6d414f079356c.wav"
+    },
+    {
+      "id": "libri_292cce5726592311a1ee",
+      "speaker_id": "8463",
+      "source": "librispeech-test-clean",
+      "text": "THIS WAS WHAT DID THE MISCHIEF SO FAR AS THE RUNNING AWAY WAS CONCERNED",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_292cce5726592311a1ee.wav"
+    },
+    {
+      "id": "libri_63318d6008e585528724",
+      "speaker_id": "8463",
+      "source": "librispeech-test-clean",
+      "text": "IT IS HARDLY NECESSARY TO SAY MORE OF THEM HERE",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_63318d6008e585528724.wav"
+    },
+    {
+      "id": "libri_34aef44966839498c510",
+      "speaker_id": "8463",
+      "source": "librispeech-test-clean",
+      "text": "JOHN WESLEY COMBASH JACOB TAYLOR AND THOMAS EDWARD SKINNER",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_34aef44966839498c510.wav"
+    },
+    {
+      "id": "libri_4057f290ab21369f4455",
+      "speaker_id": "8463",
+      "source": "librispeech-test-clean",
+      "text": "AS USUAL NOTHING WAS DONE IN THE WAY OF PUNISHMENT",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_4057f290ab21369f4455.wav"
+    },
+    {
+      "id": "libri_53edaac0411cca764c0d",
+      "speaker_id": "8463",
+      "source": "librispeech-test-clean",
+      "text": "I NEVER KNEW OF BUT ONE MAN WHO COULD EVER PLEASE HIM",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/libri_53edaac0411cca764c0d.wav"
+    },
+    {
+      "id": "fleurs_1e754e6c16f17dce4ef4",
+      "speaker_id": null,
+      "source": "fleurs-en_us-test",
+      "text": "the hot chocolate is up to belgian standards fruit juices are pricey but excellent",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/fleurs_1e754e6c16f17dce4ef4.wav"
+    },
+    {
+      "id": "fleurs_3ea81e1571da1d608e17",
+      "speaker_id": null,
+      "source": "fleurs-en_us-test",
+      "text": "scientists hope to understand how planets form especially how the earth formed since comets collided with the earth long ago",
+      "clean_path": "/Users/assabasova/speech-modulation-asr/data/master/clean/fleurs_3ea81e1571da1d608e17.wav"
+    }
+  ]
+}
