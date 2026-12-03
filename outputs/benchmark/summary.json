@@ -1,0 +1,164 @@
+[
+  {
+    "receiver": "Classical DSP",
+    "link_name": "am_normal",
+    "n_clips": 12,
+    "mean_stoi": 0.8759,
+    "mean_snr_db": 11.7,
+    "mean_latency_ms": 29.87,
+    "link_cls_acc": null
+  },
+  {
+    "receiver": "Classical DSP",
+    "link_name": "am_overmod",
+    "n_clips": 12,
+    "mean_stoi": 0.9095,
+    "mean_snr_db": 13.89,
+    "mean_latency_ms": 31.24,
+    "link_cls_acc": null
+  },
+  {
+    "receiver": "Classical DSP",
+    "link_name": "dsbsc_phase",
+    "n_clips": 12,
+    "mean_stoi": 0.8505,
+    "mean_snr_db": -3.0,
+    "mean_latency_ms": 33.07,
+    "link_cls_acc": null
+  },
+  {
+    "receiver": "Classical DSP",
+    "link_name": "fm_nbfm",
+    "n_clips": 12,
+    "mean_stoi": 0.9543,
+    "mean_snr_db": 16.74,
+    "mean_latency_ms": 39.8,
+    "link_cls_acc": null
+  },
+  {
+    "receiver": "Classical DSP",
+    "link_name": "fsk_bfsk",
+    "n_clips": 12,
+    "mean_stoi": 0.8325,
+    "mean_snr_db": 11.2,
+    "mean_latency_ms": 20.88,
+    "link_cls_acc": null
+  },
+  {
+    "receiver": "Classical DSP",
+    "link_name": "psk_bpsk",
+    "n_clips": 12,
+    "mean_stoi": 0.5067,
+    "mean_snr_db": -2.97,
+    "mean_latency_ms": 21.94,
+    "link_cls_acc": null
+  },
+  {
+    "receiver": "IQ-Feature MLP (Blind)",
+    "link_name": "am_normal",
+    "n_clips": 12,
+    "mean_stoi": 0.8221,
+    "mean_snr_db": 3.68,
+    "mean_latency_ms": 134.03,
+    "link_cls_acc": 1.0
+  },
+  {
+    "receiver": "IQ-Feature MLP (Blind)",
+    "link_name": "am_overmod",
+    "n_clips": 12,
+    "mean_stoi": 0.8406,
+    "mean_snr_db": 6.03,
+    "mean_latency_ms": 131.59,
+    "link_cls_acc": 0.0
+  },
+  {
+    "receiver": "IQ-Feature MLP (Blind)",
+    "link_name": "dsbsc_phase",
+    "n_clips": 12,
+    "mean_stoi": 0.5786,
+    "mean_snr_db": -2.97,
+    "mean_latency_ms": 138.07,
+    "link_cls_acc": 1.0
+  },
+  {
+    "receiver": "IQ-Feature MLP (Blind)",
+    "link_name": "fm_nbfm",
+    "n_clips": 12,
+    "mean_stoi": 0.4771,
+    "mean_snr_db": -2.54,
+    "mean_latency_ms": 132.38,
+    "link_cls_acc": 0.667
+  },
+  {
+    "receiver": "IQ-Feature MLP (Blind)",
+    "link_name": "fsk_bfsk",
+    "n_clips": 12,
+    "mean_stoi": 0.4049,
+    "mean_snr_db": -1.89,
+    "mean_latency_ms": 134.28,
+    "link_cls_acc": 1.0
+  },
+  {
+    "receiver": "IQ-Feature MLP (Blind)",
+    "link_name": "psk_bpsk",
+    "n_clips": 12,
+    "mean_stoi": 0.3518,
+    "mean_snr_db": -3.01,
+    "mean_latency_ms": 129.97,
+    "link_cls_acc": 1.0
+  },
+  {
+    "receiver": "RFNeuralRx (ONNX)",
+    "link_name": "am_normal",
+    "n_clips": 12,
+    "mean_stoi": 0.8538,
+    "mean_snr_db": 9.77,
+    "mean_latency_ms": 929.6,
+    "link_cls_acc": 1.0
+  },
+  {
+    "receiver": "RFNeuralRx (ONNX)",
+    "link_name": "am_overmod",
+    "n_clips": 12,
+    "mean_stoi": 0.8784,
+    "mean_snr_db": 10.39,
+    "mean_latency_ms": 979.46,
+    "link_cls_acc": 0.083
+  },
+  {
+    "receiver": "RFNeuralRx (ONNX)",
+    "link_name": "dsbsc_phase",
+    "n_clips": 12,
+    "mean_stoi": 0.9054,
+    "mean_snr_db": -2.86,
+    "mean_latency_ms": 978.03,
+    "link_cls_acc": 1.0
+  },
+  {
+    "receiver": "RFNeuralRx (ONNX)",
+    "link_name": "fm_nbfm",
+    "n_clips": 12,
+    "mean_stoi": 0.8681,
+    "mean_snr_db": 10.24,
+    "mean_latency_ms": 966.71,
+    "link_cls_acc": 0.917
+  },
+  {
+    "receiver": "RFNeuralRx (ONNX)",
+    "link_name": "fsk_bfsk",
+    "n_clips": 12,
+    "mean_stoi": 0.4258,
+    "mean_snr_db": -0.97,
+    "mean_latency_ms": 924.83,
+    "link_cls_acc": 1.0
+  },
+  {
+    "receiver": "RFNeuralRx (ONNX)",
+    "link_name": "psk_bpsk",
+    "n_clips": 12,
+    "mean_stoi": 0.4609,
+    "mean_snr_db": -2.97,
+    "mean_latency_ms": 904.88,
+    "link_cls_acc": 1.0
+  }
+]

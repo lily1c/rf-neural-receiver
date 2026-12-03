@@ -1,0 +1,19 @@
+receiver,link_name,n_clips,mean_stoi,mean_snr_db,mean_latency_ms,link_cls_acc
+Classical DSP,am_normal,12,0.8759,11.7,29.87,
+Classical DSP,am_overmod,12,0.9095,13.89,31.24,
+Classical DSP,dsbsc_phase,12,0.8505,-3.0,33.07,
+Classical DSP,fm_nbfm,12,0.9543,16.74,39.8,
+Classical DSP,fsk_bfsk,12,0.8325,11.2,20.88,
+Classical DSP,psk_bpsk,12,0.5067,-2.97,21.94,
+IQ-Feature MLP (Blind),am_normal,12,0.8221,3.68,134.03,1.0
+IQ-Feature MLP (Blind),am_overmod,12,0.8406,6.03,131.59,0.0
+IQ-Feature MLP (Blind),dsbsc_phase,12,0.5786,-2.97,138.07,1.0
+IQ-Feature MLP (Blind),fm_nbfm,12,0.4771,-2.54,132.38,0.667
+IQ-Feature MLP (Blind),fsk_bfsk,12,0.4049,-1.89,134.28,1.0
+IQ-Feature MLP (Blind),psk_bpsk,12,0.3518,-3.01,129.97,1.0
+RFNeuralRx (ONNX),am_normal,12,0.8538,9.77,929.6,1.0
+RFNeuralRx (ONNX),am_overmod,12,0.8784,10.39,979.46,0.083
+RFNeuralRx (ONNX),dsbsc_phase,12,0.9054,-2.86,978.03,1.0
+RFNeuralRx (ONNX),fm_nbfm,12,0.8681,10.24,966.71,0.917
+RFNeuralRx (ONNX),fsk_bfsk,12,0.4258,-0.97,924.83,1.0
+RFNeuralRx (ONNX),psk_bpsk,12,0.4609,-2.97,904.88,1.0
